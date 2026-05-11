@@ -1,0 +1,13 @@
+# frontend
+taskflow-frontend/node_modules
+taskflow-frontend/dist
+
+# backend
+taskflow-backend/target
+
+# env
+.env
+
+# ide
+.vscode
+.idea
